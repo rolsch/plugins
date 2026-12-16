@@ -444,6 +444,7 @@
                         <dns_cn>Core-Networks</dns_cn>
                         <dns_conoha>ConoHa</dns_conoha>
                         <dns_constellix>Constellix</dns_constellix>
+                        <dns_contabo>Contabo</dns_contabo>
                         <dns_cpanel>cPanel</dns_cpanel>
                         <dns_cyon>cyon.ch</dns_cyon>
                         <dns_ddnss>DDNSS</dns_ddnss>
@@ -1409,6 +1410,21 @@
                 <dns_constellix_secret type="TextField">
                     <Required>N</Required>
                 </dns_constellix_secret>
+                <dns_contabo_clientid type="TextField">
+                    <Required>N</Required>
+                </dns_contabo_clientid>
+                <dns_contabo_secret type="TextField">
+                    <Required>N</Required>
+                </dns_contabo_secret>
+                <dns_contabo_user type="TextField">
+                    <Required>N</Required>
+                </dns_contabo_user>
+                <dns_contabo_password type="TextField">
+                    <Required>N</Required>
+                </dns_contabo_password>
+                <dns_contabo_zone type="TextField">
+                    <Required>N</Required>
+                </dns_contabo_zone>
                 <dns_exoscale_key type="TextField">
                     <Required>N</Required>
                 </dns_exoscale_key>

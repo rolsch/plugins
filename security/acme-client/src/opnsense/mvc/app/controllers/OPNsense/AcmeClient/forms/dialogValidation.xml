@@ -2098,6 +2098,37 @@
         <type>password</type>
     </field>
     <field>
+        <label>Contabo</label>
+        <type>header</type>
+        <style>table_dns table_dns_contabo</style>
+    </field>
+    <field>
+        <id>validation.dns_contabo_clientid</id>
+        <label>Client ID</label>
+        <type>text</type>
+    </field>
+    <field>
+        <id>validation.dns_contabo_secret</id>
+        <label>Client Secret</label>
+        <type>password</type>
+    </field>
+    <field>
+        <id>validation.dns_contabo_user</id>
+        <label>API User</label>
+        <type>text</type>
+    </field>
+    <field>
+        <id>validation.dns_contabo_password</id>
+        <label>API Password</label>
+        <type>password</type>
+    </field>
+    <field>
+        <id>validation.dns_contabo_zone</id>
+        <label>Zone (Optional)</label>
+        <type>text</type>
+        <help>Optional zone name to pin (skips automatic zone lookup).</help>
+    </field>
+    <field>
         <label>Exoscale</label>
         <type>header</type>
         <style>table_dns table_dns_exoscale</style>
